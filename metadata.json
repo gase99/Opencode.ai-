@@ -1,0 +1,6 @@
+{
+  "name": "ایجنت کد",
+  "description": "دستیار هوش مصنوعی فارسی راست‌چین با پشتیبانی از OpenCode، Gemini و مدیریت مخازن GitHub و حالت‌های Plan/Build",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
